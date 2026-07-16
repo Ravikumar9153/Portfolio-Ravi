@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Kumar | Portfolio</title>
+ <style>
+    :root { --primary: #3498db; --bg: #f4f4f9; --text: #333; --card-bg: #fff;}
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: var(--bg); color: var(--text); transition: 0.4s; }
+    .container { max-width: 800px; margin: auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    h1 { color: #2c3e50; margin-bottom: 5px; }
+    .header { display: flex; justify-content: space-between; align-items: center; }
+    .section { margin-bottom: 40px; }
+    .skill-tag { background: var(--primary); color: white; padding: 6px 15px; border-radius: 20px; display: inline-block; margin: 5px; font-size: 0.9em; font-weight: bold; }
+    
+    /* --- PROJECT CARD STYLES --- */
+    .project { border-left: 5px solid var(--primary); padding: 20px; margin-bottom: 20px; background: var(--card-bg); border-radius: 0 8px 8px 0; transition: 0.3s; }
+    .project:hover { background: #edf7ff; transform: translateX(10px); }
+    
+    button { cursor: pointer; padding: 10px 20px; background: #2c3e50; color: white; border: none; border-radius: 5px; font-weight: bold; }
+
+    /* --- DARK MODE CLASSES --- */
+    .dark-mode { background: #1a1a1a; color: #ddd; }
+    .dark-mode .container { background: #2d2d2d; color: #ddd; }
+    .dark-mode h1 { color: #fff; }
+    
+    /* THE FIX: Specifically target cards in dark mode */
+    .dark-mode .project { background: #3b3b3b; }
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Ravi Kumar</h1>
+                <p><strong>BCA Student | Software Developer</strong></p>
+            </div>
+            <button onclick="document.body.classList.toggle('dark-mode')">Toggle Theme</button>
+        </div>
+        
+        <div class="section">
+            <h2>About Me</h2>
+            <p>Passionate BCA student at Annada College. I specialize in backend logic, database management, and building functional, efficient software solutions. Always eager to learn and apply new technologies.</p>
+        </div>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <span class="skill-tag">C</span> <span class="skill-tag">C++</span> <span class="skill-tag">Java</span> 
+            <span class="skill-tag">C#</span> <span class="skill-tag">SQL</span> <span class="skill-tag">HTML/CSS</span>
+        </div>
+
+        <div class="section">
+            <h2>Featured Projects</h2>
+            <div class="project">
+                <h3>Paytm Clone (Console App)</h3>
+                <p>Developed transaction logic and balance management systems to simulate real-world payment flows.</p>
+            </div>
+            <div class="project">
+                <h3>Age & Date Calculator</h3>
+                <p>C++ utility for precise chronological calculations using optimized algorithms.</p>
+            </div>
+            <div class="project">
+                <h3>Talenthunt Website</h3>
+                <p>Front-end development of an institutional website, focusing on responsive UI design.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Feel free to reach out for collaborations or opportunities!</p>
+            <p><strong>Email:</strong> ravikumarbarsot@gmail.com</p>
+            <p><strong>LinkedIn:</strong> [Your Profile Link]</p>
+        </div>
+    </div>
+
+</body>
+</html>
