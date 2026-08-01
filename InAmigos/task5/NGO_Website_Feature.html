@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation - Empowering Communities</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                            950: '#052e16',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/85 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="text-xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
+                <span class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center text-lg shadow-md shadow-brand-600/30">✨</span>
+                InAmigos<span class="text-brand-600">Foundation</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#impact" class="hover:text-brand-600 transition-colors">Impact</a>
+                <a href="#campaigns" class="hover:text-brand-600 transition-colors">Campaigns</a>
+                <a href="#volunteer" class="hover:text-brand-600 transition-colors">Volunteer</a>
+                <a href="#testimonials" class="hover:text-brand-600 transition-colors">Testimonials</a>
+                <a href="#contact" class="hover:text-brand-600 transition-colors">Contact</a>
+            </nav>
+
+            <button onclick="openDonateModal()" class="px-6 py-2.5 text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 rounded-xl shadow-lg shadow-brand-600/30 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                Donate Now
+            </button>
+        </div>
+    </header>
+
+    <main class="space-y-24 pb-20">
+
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-br from-brand-950 via-brand-900 to-slate-900 text-white py-24 sm:py-32 overflow-hidden">
+            <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#4ade80_1px,transparent_1px)] [background-size:24px_24px]"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold uppercase tracking-wider text-brand-200 bg-brand-800/60 rounded-full border border-brand-700/50 shadow-inner">
+                    <span>🌟</span> Transforming Futures Together
+                </div>
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
+                    Empowering Communities, <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-emerald-200">Transforming Lives</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto font-normal leading-relaxed">
+                    Join our mission to bring education, nourishment, and hope to underprivileged regions across the globe.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 pt-4">
+                    <button onclick="openDonateModal()" class="px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-2xl shadow-xl shadow-brand-500/30 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                        Support Cause
+                    </button>
+                    <a href="#volunteer" class="px-8 py-4 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold rounded-2xl transition-all">
+                        Join as Volunteer
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Showcase -->
+        <section id="impact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xl p-8 sm:p-14 space-y-12">
+                <div class="text-center max-w-2xl mx-auto space-y-3">
+                    <span class="px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 rounded-full">Our Milestones</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Our Impact in Numbers</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">See how your generous contributions are making a tangible difference every day.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-gradient-to-br from-brand-50/50 to-white p-8 rounded-2xl border border-brand-100 shadow-sm space-y-2">
+                        <div class="text-4xl sm:text-5xl font-black text-brand-600 tracking-tight">10,000+</div>
+                        <div class="text-sm font-bold text-slate-700 uppercase tracking-wider">Meals Served</div>
+                    </div>
+                    <div class="bg-gradient-to-br from-brand-50/50 to-white p-8 rounded-2xl border border-brand-100 shadow-sm space-y-2">
+                        <div class="text-4xl sm:text-5xl font-black text-brand-600 tracking-tight">500+</div>
+                        <div class="text-sm font-bold text-slate-700 uppercase tracking-wider">Children Educated</div>
+                    </div>
+                    <div class="bg-gradient-to-br from-brand-50/50 to-white p-8 rounded-2xl border border-brand-100 shadow-sm space-y-2">
+                        <div class="text-4xl sm:text-5xl font-black text-brand-600 tracking-tight">50+</div>
+                        <div class="text-sm font-bold text-slate-700 uppercase tracking-wider">Communities Reached</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campaigns Section -->
+        <section id="campaigns" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-12">
+                <div class="text-center max-w-2xl mx-auto space-y-3">
+                    <span class="px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 rounded-full">Active Drives</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Featured Campaigns</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Support our current active initiatives designed to uplift vulnerable neighborhoods.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Campaign Card 1 -->
+                    <div class="bg-white rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between">
+                        <div class="p-6 space-y-4">
+                            <div class="w-full h-48 rounded-2xl bg-brand-100 flex items-center justify-center text-4xl shadow-inner">
+                                📚
+                            </div>
+                            <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 rounded-full">Education</span>
+                            <h3 class="text-xl font-bold text-slate-900">Back-to-School Kit Drive</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Providing notebooks, stationery, and backpacks to over 500 children ahead of the academic term.
+                            </p>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <!-- Progress Bar -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-semibold text-slate-600">
+                                    <span>Raised: $4,200</span>
+                                    <span>Goal: $5,000</span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                                    <div class="bg-brand-600 h-full rounded-full" style="width: 84%;"></div>
+                                </div>
+                            </div>
+                            <button onclick="openDonateModal()" class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-sm transition-all shadow-md cursor-pointer">
+                                Donate to Campaign
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Campaign Card 2 -->
+                    <div class="bg-white rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between">
+                        <div class="p-6 space-y-4">
+                            <div class="w-full h-48 rounded-2xl bg-brand-100 flex items-center justify-center text-4xl shadow-inner">
+                                🍲
+                            </div>
+                            <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 rounded-full">Nourishment</span>
+                            <h3 class="text-xl font-bold text-slate-900">Community Meal Initiative</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Delivering hot, nutritious meals daily to daily-wage workers and underprivileged families.
+                            </p>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <!-- Progress Bar -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-semibold text-slate-600">
+                                    <span>Raised: $8,500</span>
+                                    <span>Goal: $10,000</span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                                    <div class="bg-brand-600 h-full rounded-full" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <button onclick="openDonateModal()" class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-sm transition-all shadow-md cursor-pointer">
+                                Donate to Campaign
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Campaign Card 3 -->
+                    <div class="bg-white rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between">
+                        <div class="p-6 space-y-4">
+                            <div class="w-full h-48 rounded-2xl bg-brand-100 flex items-center justify-center text-4xl shadow-inner">
+                                🩺
+                            </div>
+                            <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 rounded-full">Healthcare</span>
+                            <h3 class="text-xl font-bold text-slate-900">Rural Health Checkup Camp</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Organizing free health camps providing vital screenings, check-ups, and medicines in remote areas.
+                            </p>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <!-- Progress Bar -->
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-xs font-semibold text-slate-600">
+                                    <span>Raised: $3,100</span>
+                                    <span>Goal: $6,000</span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                                    <div class="bg-brand-600 h-full rounded-full" style="width: 51%;"></div>
+                                </div>
+                            </div>
+                            <button onclick="openDonateModal()" class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-sm transition-all shadow-md cursor-pointer">
+                                Donate to Campaign
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volunteers Section -->
+        <section id="volunteer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-white rounded-3xl border border-slate-200/80 shadow-xl p-8 sm:p-14">
+                
+                <!-- Left Details Content -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 rounded-full">Join Our Team</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Become a Volunteer</h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Your time and energy can create lasting changes. Join a passionate community of changemakers dedicating their weekends and skills to community welfare.
+                    </p>
+                    <div class="space-y-3 text-sm font-semibold text-slate-700">
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs">✓</span> Flexible scheduling options
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs">✓</span> Official volunteering certificate
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs">✓</span> Skill-building workshops & meetups
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Application Form -->
+                <div class="lg:col-span-7 bg-slate-50/80 p-6 sm:p-8 rounded-2xl border border-slate-200/60 shadow-inner">
+                    <form id="volunteerForm" onsubmit="handleVolunteerSubmit(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Full Name</label>
+                            <input type="text" id="volName" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/15 outline-none transition text-sm bg-white">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">Email Address</label>
+                                <input type="email" id="volEmail" required placeholder="jane@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/15 outline-none transition text-sm bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">Phone Number</label>
+                                <input type="tel" id="volPhone" required placeholder="+1 (555) 000-0000" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/15 outline-none transition text-sm bg-white">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1">Area of Interest</label>
+                            <select id="volInterest" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/15 outline-none transition text-sm bg-white cursor-pointer">
+                                <option value="Education Support">Education & Tutoring Drives</option>
+                                <option value="Food Distribution">Food & Nutrition Drives</option>
+                                <option value="Healthcare Support">Rural Health Camps Support</option>
+                                <option value="Community Outreach">General Community Outreach</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl shadow-lg shadow-brand-600/35 transition-all cursor-pointer">
+                            Submit Application
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+     <!-- Contact Section -->
+        <section id="contact" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-900 to-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-200 bg-brand-800/80 rounded-full">Get in Touch</span>
+                    <h3 class="text-3xl font-extrabold tracking-tight">Have Questions?</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Reach out to our core team for queries regarding partnerships, institutional donations, or volunteering schedules.</p>
+                    <div class="text-sm text-brand-200 space-y-2 pt-2">
+                        <p>📍 New Delhi, India</p>
+                        <p>📧 support@inamigosfoundation.org</p>
+                    </div>
+                </div>
+                <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4 bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <div>
+                        <input type="text" id="conName" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-700 text-white placeholder-slate-400 focus:border-brand-400 outline-none text-sm">
+                    </div>
+                    <div>
+                        <input type="email" id="conEmail" required placeholder="Your Email" class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-700 text-white placeholder-slate-400 focus:border-brand-400 outline-none text-sm">
+                    </div>
+                    <div>
+                        <textarea id="conMsg" rows="3" required placeholder="Your Message..." class="w-full px-4 py-3 rounded-xl bg-slate-900/60 border border-slate-700 text-white placeholder-slate-400 focus:border-brand-400 outline-none text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-xl shadow-md transition-all cursor-pointer">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm space-y-4">
+            <div class="text-lg font-bold text-white flex items-center justify-center gap-2">
+                <span>✨</span> InAmigos Foundation
+            </div>
+            <p>&copy; 2026 InAmigos Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive QR Code Donation Modal (Popup Center Screen) -->
+    <div id="donateModal" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 backdrop-blur-sm hidden transition-opacity opacity-0 duration-300">
+        <div id="modalContainer" class="bg-white rounded-3xl shadow-2xl border border-slate-100 max-w-md w-full mx-4 p-8 relative transform scale-95 transition-transform duration-300 space-y-6 text-center">
+            
+            <!-- Close / Cut Button ('X') -->
+            <button onclick="closeDonateModal()" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-lg transition-colors cursor-pointer" aria-label="Close modal">
+                &times;
+            </button>
+
+            <!-- Modal Heading -->
+            <div class="space-y-2 pt-2">
+                <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 rounded-full">Secure Contribution</span>
+                <h3 class="text-2xl font-extrabold text-slate-900">Scan & Donate</h3>
+                <p class="text-sm text-slate-600">Scan the QR code using any UPI app or mobile wallet to support our cause instantly.</p>
+            </div>
+
+            <!-- QR Code Image Container -->
+            <div class="bg-brand-50/60 p-6 rounded-2xl border border-brand-100 inline-block mx-auto shadow-inner">
+                <!-- Replace 'your-qr-code.png' with your actual image path or link -->
+                <img src="qrcodeof inamigos.jpeg" alt="Donation QR Code" onerror="this.src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://inamigosfoundation.org/donate';" class="w-48 h-48 mx-auto rounded-xl object-contain shadow-sm bg-white p-2">
+            </div>
+
+            <!-- Action buttons / Success option after payment -->
+            <div class="space-y-3 pt-2">
+                <button onclick="handlePaymentComplete()" class="w-full py-3.5 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl shadow-lg shadow-brand-600/30 transition-all cursor-pointer">
+                    I Have Completed the Payment
+                </button>
+                <button onclick="closeDonateModal()" class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold rounded-xl transition-colors text-sm cursor-pointer">
+                    Cancel
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript for Functionality and Popup -->
+    <script>
+        const modal = document.getElementById('donateModal');
+        const modalContainer = document.getElementById('modalContainer');
+
+        function openDonateModal() {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContainer.classList.remove('scale-95');
+                modalContainer.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeDonateModal() {
+            modal.classList.add('opacity-0');
+            modalContainer.classList.remove('scale-100');
+            modalContainer.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function handlePaymentComplete() {
+            alert('🎉 Thank you so much for your generous support to InAmigos Foundation! Your transaction has been logged successfully.');
+            closeDonateModal();
+        }
+
+        function handleVolunteerSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('volName').value;
+            alert(`Thank you, ${name}! Your volunteer application has been submitted successfully. We will reach out via email shortly.`);
+            document.getElementById('volunteerForm').reset();
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for contacting InAmigos Foundation. We have received your message and will respond within 24 hours.');
+            document.getElementById('contactForm').reset();
+        }
+
+        // Close modal when clicking outside the container box
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeDonateModal();
+            }
+        }
+    </script>
+
+</body>
+</html>
